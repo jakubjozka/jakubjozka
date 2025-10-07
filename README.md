@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Jakub Šmotek. I'm studying Software Engineering at Charles University in Prague, currently in my second year. Most of my projects have been games made with Godot, Unity, or WPF in C#. C# is the language I know best, but I also code in Python, C++, and JavaScript/TypeScript. I've worked with Arduino, made a few simple websites, and played around with small AI projects in Python—mostly experimenting with APIs and automation for fun.
+Hi, I'm Jakub Šmotek. I'm studying Software Engineering at Charles University in Prague, currently in my second year. Most of my projects have been games made with Godot, Unity, or WPF in C#. C# is the language I know best, but I also code in Python, C++, and JavaScript/TypeScript. I've worked with Arduino, made a few simple websites, and played around with small AI projects in Python, mostly experimenting with APIs and automation for fun.
 
 
 # 💻 Tech Stack:
